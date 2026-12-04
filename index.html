@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Servicios Integrales JP: limpieza industrial, comercial y domiciliaria, además de mantenimiento general.">
+  <title>Servicios Integrales JP I.R.L. | Limpieza y mantenimiento</title>
+  <style>
+    :root{--navy:#071b34;--blue:#123e68;--cyan:#36b6c9;--ink:#15263a;--muted:#64748b;--paper:#f4f7fa;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+    a{color:inherit;text-decoration:none} .wrap{width:min(1140px,calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid #e7edf3}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.02em;color:var(--navy)}
+    .brand-mark{width:42px;height:42px;border-radius:10px;background:var(--navy);display:grid;place-items:center;color:#fff;font-size:15px;font-weight:900;position:relative;overflow:hidden}
+    .brand-mark:after{content:"";position:absolute;width:28px;height:4px;background:var(--cyan);transform:rotate(-45deg);bottom:8px;right:-3px}
+    .brand small{display:block;font-size:10px;letter-spacing:.18em;color:#728196;font-weight:700;margin-top:-3px}
+    nav{display:flex;align-items:center;gap:28px;font-size:13px;font-weight:700;color:#34465b}
+    nav a:hover{color:#1599b3}.nav-cta,.btn{background:var(--cyan);color:#052238;padding:12px 19px;border-radius:5px;font-weight:800;font-size:13px;display:inline-flex;align-items:center;justify-content:center;transition:.2s}
+    .nav-cta:hover,.btn:hover{background:#69d0dc;transform:translateY(-2px)}
+    .hero{background:linear-gradient(112deg,rgba(4,20,39,.96),rgba(9,42,70,.82)),url('https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=2000&q=85') center/cover;min-height:620px;color:white;display:flex;align-items:center;position:relative}
+    .hero:after{content:"";position:absolute;left:0;bottom:0;width:100%;height:5px;background:linear-gradient(90deg,var(--cyan) 0 28%,transparent 28%)}
+    .hero-content{max-width:720px;padding:90px 0}
+    .eyebrow{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--cyan);font-weight:800;display:flex;align-items:center;gap:10px}
+    .eyebrow:before{content:"";height:2px;width:28px;background:var(--cyan)}
+    h1{font-size:clamp(42px,6vw,72px);line-height:1.04;letter-spacing:-.045em;margin:22px 0 22px;font-weight:850}
+    h1 span{color:var(--cyan)} .hero p{font-size:17px;color:#d2dce7;max-width:570px;margin:0 0 32px}
+    .hero-actions{display:flex;gap:13px;flex-wrap:wrap}.btn-outline{border:1px solid #9aafc3;color:white;padding:11px 19px;border-radius:5px;font-size:13px;font-weight:700}
+    .trust{background:var(--navy);color:white}.trust-grid{display:grid;grid-template-columns:repeat(3,1fr);padding:25px 0;gap:20px}
+    .trust-item{display:flex;align-items:center;gap:13px;padding:5px 20px;border-right:1px solid #29415b}.trust-item:last-child{border:0}
+    .trust-icon{width:38px;height:38px;border:1px solid #3d607d;color:var(--cyan);border-radius:50%;display:grid;place-items:center;font-size:18px}
+    .trust strong{display:block;font-size:13px}.trust small{color:#aebdcb;font-size:11px}
+    section{padding:92px 0}.section-head{max-width:660px;margin-bottom:42px}.section-head.center{text-align:center;margin:0 auto 46px}.kicker{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#1599b3;font-weight:850}
+    h2{font-size:clamp(30px,4vw,43px);line-height:1.12;letter-spacing:-.035em;color:var(--navy);margin:12px 0 16px}
+    .section-head p{color:var(--muted);margin:0;font-size:15px}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+    .about-photo{min-height:440px;border-radius:8px;background:linear-gradient(0deg,rgba(4,25,47,.08),rgba(4,25,47,.08)),url('https://images.unsplash.com/photo-1581093458791-9d42e3c5e6e4?auto=format&fit=crop&w=1100&q=85') center/cover;position:relative}
+    .photo-note{position:absolute;right:-18px;bottom:25px;background:var(--cyan);padding:19px 23px;color:var(--navy);font-weight:850;border-radius:4px;max-width:205px;font-size:14px;line-height:1.35}
+    .about-copy p{color:var(--muted);font-size:15px}.checks{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin:25px 0 30px}
+    .check{font-size:13px;font-weight:700;color:#263c53}.check:before{content:"✓";color:#1599b3;font-weight:900;margin-right:9px}
+    .services{background:var(--paper)}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .service{background:white;border:1px solid #e5ebf1;border-radius:7px;padding:27px 25px;min-height:218px;transition:.2s}
+    .service:hover{transform:translateY(-5px);box-shadow:0 15px 35px rgba(7,27,52,.09);border-color:#b9dfe5}
+    .service-icon{width:48px;height:48px;border-radius:7px;background:#e8f7f9;color:#087f98;display:grid;place-items:center;font-size:23px;margin-bottom:18px}
+    .service h3{font-size:17px;color:var(--navy);margin:0 0 9px}.service p{font-size:13px;color:var(--muted);margin:0}
+    .banner{background:linear-gradient(105deg,rgba(5,25,48,.97),rgba(12,56,86,.93)),url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1800&q=85') center/cover;color:#fff}
+    .banner-grid{display:flex;align-items:center;justify-content:space-between;gap:35px}.banner h2{color:white;max-width:670px;margin-bottom:10px}.banner p{color:#c2d0dc;margin:0;max-width:620px;font-size:14px}
+    .values-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}.value{border-left:3px solid var(--cyan);padding:5px 0 5px 20px}.value h3{color:var(--navy);font-size:16px;margin:0 0 7px}.value p{color:var(--muted);font-size:13px;margin:0}
+    .contact{background:var(--paper)}.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:start}
+    .contact-info p{color:var(--muted);font-size:14px}.contact-line{display:flex;gap:13px;margin-top:22px;align-items:center}.contact-line b{display:block;color:var(--navy);font-size:13px}.contact-line small{color:var(--muted);font-size:12px}
+    form{background:white;padding:30px;border:1px solid #e5ebf1;border-radius:7px;display:grid;grid-template-columns:1fr 1fr;gap:15px}
+    label{font-size:11px;font-weight:800;color:#40546a;display:block;margin-bottom:6px}.field.full{grid-column:1/-1}input,textarea,select{width:100%;padding:12px 13px;border:1px solid #dce4eb;border-radius:4px;font:inherit;font-size:13px;color:var(--ink);background:#fff}textarea{min-height:110px;resize:vertical}form button{border:0;cursor:pointer;grid-column:1/-1;width:max-content}
+    footer{background:#041426;color:#aab9c8;padding:28px 0;font-size:11px}.footer-row{display:flex;justify-content:space-between;gap:20px;align-items:center}.footer-brand{color:white;font-weight:800;letter-spacing:.05em}
+    @media(max-width:800px){nav{gap:13px}nav a:not(.nav-cta){display:none}.hero{min-height:560px}.about-grid,.contact-grid{grid-template-columns:1fr;gap:35px}.about-photo{min-height:330px}.service-grid{grid-template-columns:repeat(2,1fr)}.banner-grid{display:block}.banner .btn{margin-top:25px}}
+    @media(max-width:540px){.wrap{width:min(100% - 30px,1140px)}.nav{height:68px}.brand{font-size:13px}.nav-cta{padding:10px 12px;font-size:11px}.hero-content{padding:75px 0}.hero p{font-size:15px}.trust-grid{grid-template-columns:1fr;padding:14px 0;gap:7px}.trust-item{border:0;padding:7px 3px}.trust-icon{width:34px;height:34px}section{padding:68px 0}.service-grid,.values-grid{grid-template-columns:1fr}.service{min-height:0}.checks{grid-template-columns:1fr}.photo-note{right:10px}.footer-row{display:block}.footer-row span{display:block;margin-top:8px}form{padding:20px;grid-template-columns:1fr}.field.full{grid-column:auto}form button{grid-column:auto}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#inicio"><span class="brand-mark">JP</span><span>SERVICIOS INTEGRALES JP I.R.L.<small>LIMPIEZA · MANTENIMIENTO</small></span></a>
+    <nav><a href="#nosotros">Nosotros</a><a href="#servicios">Servicios</a><a href="#contacto">Contacto</a><a class="nav-cta" href="#contacto">Solicitar cotización</a></nav>
+  </div>
+</header>
+<main>
+  <section class="hero" id="inicio">
+    <div class="wrap"><div class="hero-content">
+      <div class="eyebrow">Soluciones integrales para tu empresa</div>
+      <h1>Espacios limpios.<br><span>Operaciones</span> eficientes.</h1>
+      <p>Servicios de limpieza y mantenimiento para empresas, instalaciones y hogares. Trabajamos con compromiso, responsabilidad y atención a cada detalle.</p>
+      <div class="hero-actions"><a class="btn" href="https://wa.me/56985204903" target="_blank" rel="noopener">Cotizar por WhatsApp ↗</a><a class="btn-outline" href="#servicios">Conocer servicios</a></div>
+    </div></div>
+  </section>
+  <div class="trust"><div class="wrap trust-grid">
+    <div class="trust-item"><span class="trust-icon">✓</span><div><strong>Compromiso y responsabilidad</strong><small>En cada trabajo que realizamos</small></div></div>
+    <div class="trust-item"><span class="trust-icon">⌂</span><div><strong>Soluciones integrales</strong><small>Servicios para distintos espacios</small></div></div>
+    <div class="trust-item"><span class="trust-icon">◇</span><div><strong>Atención personalizada</strong><small>De acuerdo con tus necesidades</small></div></div>
+  </div></div>
+  <section id="nosotros"><div class="wrap about-grid">
+    <div class="about-photo"><div class="photo-note">Calidad y dedicación en cada servicio.</div></div>
+    <div class="about-copy"><div class="kicker">Conócenos</div><h2>Un equipo comprometido con cada espacio.</h2>
+      <p>En Servicios Integrales JP I.R.L. entregamos soluciones de limpieza y mantenimiento orientadas a mantener espacios seguros, ordenados y en óptimas condiciones.</p>
+      <p>Nuestro enfoque está en realizar cada labor con responsabilidad, planificación y atención a los detalles, adaptándonos a los requerimientos de cada cliente.</p>
+      <div class="checks"><span class="check">Trabajo responsable</span><span class="check">Atención al detalle</span><span class="check">Soluciones a medida</span><span class="check">Compromiso constante</span></div>
+      <a class="btn" href="#contacto">Hablemos de tu proyecto ↗</a>
+    </div>
+  </div></section>
+  <section class="services" id="servicios"><div class="wrap">
+    <div class="section-head center"><div class="kicker">Qué hacemos</div><h2>Servicios diseñados para cada necesidad.</h2><p>Contamos con distintas soluciones de limpieza y mantenimiento para espacios comerciales, industriales y residenciales.</p></div>
+    <div class="service-grid">
+      <article class="service"><div class="service-icon">☀</div><h3>Limpieza de paneles solares</h3><p>Limpieza especializada para contribuir al buen estado y rendimiento de tus instalaciones solares.</p></article>
+      <article class="service"><div class="service-icon">⌂</div><h3>Limpieza de techumbres</h3><p>Retiro de suciedad y limpieza de techumbres para conservar tus instalaciones.</p></article>
+      <article class="service"><div class="service-icon">▤</div><h3>Limpieza de ventanales</h3><p>Limpieza de vidrios y superficies acristaladas en espacios comerciales y particulares.</p></article>
+      <article class="service"><div class="service-icon">ϟ</div><h3>Limpieza de cercos eléctricos</h3><p>Mantención y limpieza de cercos eléctricos, con atención a sus componentes.</p></article>
+      <article class="service"><div class="service-icon">▦</div><h3>Aseo de oficinas y empresas</h3><p>Soluciones de aseo para mantener ambientes de trabajo limpios y ordenados.</p></article>
+      <article class="service"><div class="service-icon">⌂</div><h3>Aseo domiciliario</h3><p>Limpieza de hogares y espacios residenciales según los requerimientos del cliente.</p></article>
+      <article class="service"><div class="service-icon">▧</div><h3>Lavado de alfombras</h3><p>Tratamiento de alfombras para ayudar a recuperar su limpieza y buena apariencia.</p></article>
+      <article class="service"><div class="service-icon">✧</div><h3>Tratamiento de pisos</h3><p>Decapado, limpieza y abrillantado de pisos para una terminación cuidada.</p></article>
+      <article class="service"><div class="service-icon">⚙</div><h3>Mantenimiento general</h3><p>Apoyo en labores generales de mantenimiento para conservar instalaciones en buen estado.</p></article>
+    </div>
+  </div></section>
+  <section class="banner"><div class="wrap banner-grid"><div><div class="eyebrow">Trabajemos juntos</div><h2>Tu espacio necesita un servicio a la altura.</h2><p>Cuéntanos qué necesitas. Podemos revisar los requerimientos de tu empresa, instalación o domicilio y preparar una propuesta.</p></div><a class="btn" href="#contacto">Solicitar información ↗</a></div></section>
+  <section><div class="wrap"><div class="section-head center"><div class="kicker">Nuestra forma de trabajar</div><h2>La calidad está en los detalles.</h2></div>
+    <div class="values-grid"><div class="value"><h3>Responsabilidad</h3><p>Tomamos cada servicio con seriedad y compromiso, respetando los requerimientos acordados.</p></div><div class="value"><h3>Adaptabilidad</h3><p>Buscamos soluciones que respondan a las características de cada espacio y cliente.</p></div><div class="value"><h3>Atención al detalle</h3><p>Nos enfocamos en realizar un trabajo cuidadoso y mantener una comunicación clara.</p></div></div>
+  </div></section>
+  <section class="contact" id="contacto"><div class="wrap contact-grid">
+    <div class="contact-info"><div class="kicker">Contacto</div><h2>Conversemos sobre lo que necesitas.</h2><p>Solicita información o una cotización. Completa el formulario y déjanos tus datos para poder contactarte.</p>
+      <div class="contact-line"><span class="service-icon">✉</span><div><b>Correo electrónico</b><small><a href="mailto:Limpiezaintegralesirl@gmail.com">Limpiezaintegralesirl@gmail.com</a></small></div></div>
+      <div class="contact-line"><span class="service-icon">☎</span><div><b>Teléfono / WhatsApp</b><small><a href="https://wa.me/56985204903" target="_blank" rel="noopener">+56 9 8520 4903 · Escribir por WhatsApp</a></small></div></div>
+      <div class="contact-line"><span class="service-icon">⌖</span><div><b>Ubicación</b><small>Iquique, Alto Hospicio y alrededores, Región de Tarapacá</small></div></div>
+    </div>
+    <form id="contactForm">
+      <div class="field"><label for="nombre">NOMBRE</label><input id="nombre" name="nombre" placeholder="Tu nombre" required></div>
+      <div class="field"><label for="empresa">EMPRESA</label><input id="empresa" name="empresa" placeholder="Nombre de tu empresa"></div>
+      <div class="field"><label for="correo">CORREO</label><input id="correo" name="correo" type="email" placeholder="tu@correo.cl" required></div>
+      <div class="field"><label for="telefono">TELÉFONO</label><input id="telefono" name="telefono" type="tel" placeholder="+56 9 ..."></div>
+      <div class="field full"><label for="servicio">SERVICIO DE INTERÉS</label><select id="servicio" name="servicio"><option>Selecciona un servicio</option><option>Limpieza de paneles solares</option><option>Limpieza de techumbres o ventanales</option><option>Aseo de oficinas y empresas</option><option>Aseo domiciliario</option><option>Lavado de alfombras y tratamiento de pisos</option><option>Mantenimiento general</option><option>Otro</option></select></div>
+      <div class="field full"><label for="mensaje">¿EN QUÉ PODEMOS AYUDARTE?</label><textarea id="mensaje" name="mensaje" placeholder="Cuéntanos brevemente qué necesitas..."></textarea></div>
+      <button class="btn" type="submit">Preparar solicitud ↗</button>
+    </form>
+  </div></section>
+</main>
+<footer><div class="wrap footer-row"><div class="footer-brand">SERVICIOS INTEGRALES JP</div><span>© 2026 Servicios Integrales JP I.R.L. Todos los derechos reservados.</span><span>Limpieza · Mantenimiento · Soluciones integrales</span></div></footer>
+<script>
+  document.getElementById('contactForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    const data = new FormData(this);
+    const subject = encodeURIComponent('Solicitud de cotización - Servicios Integrales JP');
+    const body = encodeURIComponent(
+      'Nombre: '+data.get('nombre')+'\\nEmpresa: '+data.get('empresa')+'\\nCorreo: '+data.get('correo')+
+      '\\nTeléfono: '+data.get('telefono')+'\\nServicio: '+data.get('servicio')+'\\nMensaje: '+data.get('mensaje')
+    );
+    // Reemplaza Limpiezaintegralesirl@gmail.com por el correo real de la empresa.
+    window.location.href = 'mailto:Limpiezaintegralesirl@gmail.com?subject='+subject+'&body='+body;
+  });
+</script>
+</body>
+</html>
